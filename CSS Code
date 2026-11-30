@@ -726,6 +726,14 @@ span.requested {
   color: #C8CFBC;
 }
 
+#dashboard {
+  background: rgba(23, 18, 26, 0.7);
+  border: 3px solid transparent;
+  box-shadow: none;
+  color: #C8CFBC;
+  border-radius: 8px;
+}
+
 #dashboard.own,
 .dashboard .own {
   background: rgba(23, 18, 26, 0.7);
